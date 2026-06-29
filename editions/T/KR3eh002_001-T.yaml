@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3eh002/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 活法機要
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eh002.xml
+hash: sha256:d09190164904de2d9683cb574c9f9f7152eb0492cb4608b914f2f8eede4d9d7f

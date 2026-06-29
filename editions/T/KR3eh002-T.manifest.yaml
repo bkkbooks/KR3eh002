@@ -1,0 +1,22 @@
+canonical_identifier: bkk:krp/KR3eh002/T/v1
+canonical_location: https://kanripo.org/bkk/KR3eh002/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 活法機要
+  identifiers:
+    krp: KR3eh002
+  tags:
+    kr-categories: KR3eh
+    tls-dates: dat04310
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eh002.xml
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 1, filename: KR3eh002_001-T.yaml, hash: 'sha256:d09190164904de2d9683cb574c9f9f7152eb0492cb4608b914f2f8eede4d9d7f'}
+table_of_contents: []
+hash: sha256:e43734c3919d367e3e0f71f1bf0039247d006c62a148f71bb92f2aea574c59e9
