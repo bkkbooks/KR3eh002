@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3eh002/v1
 canonical_location: https://kanripo.org/bkk/KR3eh002/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 活法機要
   identifiers:
@@ -21,4 +21,4 @@ assets:
     filename: KR3eh002_001.yaml
     hash: sha256:d09190164904de2d9683cb574c9f9f7152eb0492cb4608b914f2f8eede4d9d7f
 table_of_contents: []
-hash: sha256:f897d0a2249b4b9ae5793396d39af0b36325bba26598bf4c58938d32c57c0555
+hash: sha256:e41f6ae13fceaf0c8c6d0077a503691861257e6a26809b333f76bc90f7a4c7f4
